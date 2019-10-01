@@ -9,3 +9,6 @@ For projects using **.NET Core**, **.NET Standard** or **the SDK `.csproj` forma
 
 #### [Traditional `.csproj` format](./[Installation]-Traditional-.csproj-format)
 For **traditional .NET Framework** projects which don't use the new SDK `.csproj` format.
+
+#### [Using a Shared Project](./[Installation]-Using-a-Shared-Project)
+If the two options above don't work for you.
