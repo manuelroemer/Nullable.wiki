@@ -8,4 +8,4 @@ Please check out the guides and articles below if you are having problems with t
 For projects using **.NET Core**, **.NET Standard** or **the SDK `.csproj` format**.
 
 #### [Traditional `.csproj` format](./[Installation]-Traditional-.csproj-format)
-For traditional .NET Framework projects which don't use the new SDK `.csproj` format.
+For **traditional .NET Framework** projects which don't use the new SDK `.csproj` format.
