@@ -1,0 +1,11 @@
+Welcome to the Wiki! <br/>
+You can find additional information about the [Nullable](https://www.nuget.org/packages/nullable) NuGet package in here.
+Please check out the guides and articles below if you are having problems with the package.
+
+## 🔧 Installation Guides
+
+#### [SDK `.csproj` format](./[Installation]-SDK-.csproj-format)
+For projects using **.NET Core**, **.NET Standard** or **the SDK `.csproj` format**.
+
+#### [Traditional `.csproj` format](./[Installation]-Traditional-.csproj-format)
+For traditional .NET Framework projects which don't use the new SDK `.csproj` format.
