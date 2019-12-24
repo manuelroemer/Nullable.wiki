@@ -4,9 +4,6 @@ Please check out the guides and articles below if you are having problems with t
 
 ## 🔧 Installation Guides
 
-> :warning: At the moment, you cannot use the package with a `packages.config` file. See [this issue](https://github.com/manuelroemer/Nullable/issues/1)
-> for details. 
-
 #### [SDK `.csproj` format](./[Installation]-SDK-.csproj-format)
 For projects using **.NET Core**, **.NET Standard** or **the SDK `.csproj` format**.
 

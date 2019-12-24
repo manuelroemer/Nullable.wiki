@@ -18,12 +18,6 @@ version doesn't matter as long as you choose a version >= 2.0.
 
 ## 2. Ensure that you can install NuGet packages via package references
 
-> :warning: **Important:** <br/>
-> At the moment, the Nullable package is **not compatible** with the classig `packages.config` file
-> (see [this issue](https://github.com/manuelroemer/Nullable/issues/1) for an explanation).
-> This can easily be circumvented by using [Package References](https://docs.microsoft.com/en-us/nuget/consume-packages/package-references-in-project-files)
-> instead of the `packages.config` file though.
-
 To ensure that you can install packages as package references, go to _Visual Studio Options_ >
 _NuGet Package Manager_ > _General_ and ensure that the _Allow format selection on first package
 install_ checkbox is checked. This allows you to choose if you want to use a packages.config file or

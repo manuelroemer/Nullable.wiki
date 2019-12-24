@@ -23,7 +23,7 @@ The final structure should look like this:
 
 ## 2. Add the `NullableAttributes.cs` file
 
-Copy or download the newest version of the [`NullableAttributes.cs` file](https://github.com/manuelroemer/Nullable/blob/master/src/Nullable/NullableAttributes.cs) from this GitHub repository. Afterwards, add it to the
+Copy or download the newest version of the [`NullableAttributes.cs` file](https://github.com/manuelroemer/Nullable/blob/master/src/Nullable.ExcludeFromCodeCoverage/NullableAttributes.cs) from this GitHub repository. Afterwards, add it to the
 shared project.
 
 Placing the file in a shared project has two advantages:
