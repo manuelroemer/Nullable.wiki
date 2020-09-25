@@ -87,9 +87,9 @@ box highlighted with an arrow in the image below.
 
 ![.NET 4.7 Context](assets/guide-netcore/Switch-Fw-Net47.png)
 
-Afterwards, put your cursor on `[AllowNull]` in the code and press `F12`. The `NullableAttributes.cs` 
+Afterwards, put your cursor on `[AllowNull]` in the code and press `F12`. The `AllowNullAttribute.cs` 
 file should now be opened and you can see the code that will be compiled together with your project.
 
 If you switch the combo box to .NET Core 3.0, the behavior will change. Instead of opening the
-`NullableAttributes.cs` file, Visual Studio will open .NET Core's definition of these attributes.
+`AllowNullAttribute.cs` file, Visual Studio will open .NET Core's definition of these attributes.
 This happens, because the file no longer gets added to your build!
