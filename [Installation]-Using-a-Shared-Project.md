@@ -21,7 +21,7 @@ The final structure should look like this:
 ![Project Structure](assets/guide-shared/Project-Setup.png)
 
 
-## 2. Add the `NullableAttributes.cs` file
+## 2. Add the attribute code file(s)
 
 Copy or download the newest version of the [attribute file(s)](https://github.com/manuelroemer/Nullable/blob/master/src) from this GitHub repository. Afterwards, add it to the shared project.
 
