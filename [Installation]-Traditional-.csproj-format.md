@@ -99,7 +99,7 @@ If you have done everything correctly, you can now build your project and use th
 Furthermore, the code above should produce a compiler warning at the line with the comment.
 
 
-To ensure that the `NullableAttributes.cs` file really got added to your project, feel free to 
+To ensure that the attribute code file(s) really got added to your project, feel free to 
 put your cursor on `[AllowNull]` in the code and press `F12` afterwards. The file should now be
 opened and you can see the code that will be compiled together with your project.
 
