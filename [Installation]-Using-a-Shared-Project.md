@@ -23,7 +23,7 @@ The final structure should look like this:
 
 ## 2. Add the attribute code file(s)
 
-Copy or download the newest version of the [attribute file(s)](https://github.com/manuelroemer/Nullable/blob/master/src) from this GitHub repository. Afterwards, add it to the shared project.
+Copy or download the newest version of the [attribute file(s)](https://github.com/manuelroemer/Nullable/blob/master/src/Nullable) from this GitHub repository. Afterwards, add it to the shared project.
 
 Placing the file(s) in a shared project has two advantages:
 
