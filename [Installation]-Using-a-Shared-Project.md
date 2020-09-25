@@ -23,12 +23,11 @@ The final structure should look like this:
 
 ## 2. Add the `NullableAttributes.cs` file
 
-Copy or download the newest version of the [`NullableAttributes.cs` file](https://github.com/manuelroemer/Nullable/blob/master/src/Nullable.ExcludeFromCodeCoverage/NullableAttributes.cs) from this GitHub repository. Afterwards, add it to the
-shared project.
+Copy or download the newest version of the [attribute file(s)](https://github.com/manuelroemer/Nullable/blob/master/src) from this GitHub repository. Afterwards, add it to the shared project.
 
-Placing the file in a shared project has two advantages:
+Placing the file(s) in a shared project has two advantages:
 
-* If updates to the file happen, you will only have to do it in one place.
+* If updates to the file(s) happen, you will only have to do it in one place.
 * The attributes can be kept as `internal` classes and will still be compiled into **each** project
   that references the shared project. This is important for libraries, because this will avoid
   later name conflicts.
@@ -67,6 +66,6 @@ namespace NullableDemo
 If you have done everything correctly, you can now build your project and use these attributes.
 Furthermore, the code above should produce a compiler warning at the line with the comment.
 
-To ensure that the `NullableAttributes.cs` file really got added to your project, feel free to 
+To ensure that the attribute code file(s) really got added to your project, feel free to 
 put your cursor on `[AllowNull]` in the code and press `F12` afterwards. The file should now be
 opened and you can see the code that will be compiled together with your project.
